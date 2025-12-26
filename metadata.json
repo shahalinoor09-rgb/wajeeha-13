@@ -1,0 +1,5 @@
+{
+  "name": "Gemini RPS: Mind Reader Edition",
+  "description": "An interactive Rock-Paper-Scissors game featuring a basic AI and a 'Mind Reader' AI powered by Gemini that analyzes your play style to predict your next move.",
+  "requestFramePermissions": []
+}
